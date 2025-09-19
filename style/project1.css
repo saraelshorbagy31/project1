@@ -182,7 +182,7 @@
         
         .img3 {
             margin-top: 40px;
-            margin-left: 880px;
+            margin-left: 950px;
             position: absolute;
         }
         
@@ -391,7 +391,68 @@
             /* transform: scale(1.05); */
             box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
         }
-        
+        /* /////////////////////////////////// */
+        .div5 {
+    background-image: url(../images/11.jpg);
+    width: 1500px;
+    height: 550px;
+    margin: auto;
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 5%;
+    border-radius: 20px;
+    overflow: auto;
+    background-attachment: fixed;
+}
+.di1 {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background-image: url(../images/—Pngtree—cappuccino\ with\ latte\ art\ frothy_20873865.png);
+    background-size: cover;
+    float: left;
+    margin-top: 5%;
+    margin-left: 5%;
+    background-color: antiquewhite;
+}
+.di1:hover{
+    opacity: 0.8;
+    
+
+}
+
+.di2 {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background-image: url(../images/367938f9213ae2fc3cd4ec3b3f6e8199.jpg);
+    background-size: cover;
+    float: left;
+    margin-top: 5%;
+    margin-left: 5%;
+}
+.di2:hover{
+    opacity: 0.8;
+    
+
+}
+
+.di3 {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background-image: url(../images/pngtree-mocha-coffee-frappe-in-glass-png-image_10125630.png);
+    background-size: cover;
+    float: left;
+    margin-top: 5%;
+    margin-left: 5%;
+}
+.di3:hover{
+    opacity: 0.8;
+    
+
+}
+/* ////////////////////// */
         .container4 {
             height: 80vh;
             width: 100%;
@@ -497,7 +558,40 @@
             width: 200px;
             height: 30px;
         }
-        
+        /* ///////////////////////////// */
+        .stats {
+  width: 100%;
+  height: 300px;
+  text-align: center;
+  margin-top: 50px;
+  border: 1px solid black;
+  background-color: #0072c6;
+  background-image: url(../images/pexels-goumbik-942803.jpg);
+  background-size: cover;
+      background-attachment: fixed;
+   
+
+}
+
+.stat-box {
+  float: left;
+  width: 20%; 
+  margin: 10%     ;
+  text-align: center;
+  color: #2d1a0e;
+  position: relative;
+  /* cursor: pointer; */
+  margin-top: 100px;
+  margin-left: 40px;
+  /* opacity: 1px; */
+
+
+}
+.stats:hover{
+    opacity: 0.7;
+}
+
+
         .container6 {
             height: 55vh;
             width: 100%;
